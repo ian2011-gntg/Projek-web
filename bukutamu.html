@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Buku Tamu - Personal Web</title>
+</head>
+<body bgcolor="#caf0f8" text="#03045e" link="#0077b6" vlink="#023e8a" alink="#f4b335">
+
+    <table id="atas" width="1280" border="0" cellspacing="0" cellpadding="0" align="center">
+
+        <!-- HEADER (gambar + image map agar menu pada gambar bisa diklik) -->
+        <tr>
+            <td bgcolor="#0a1a2b">
+                <img src="assets/header.png" width="1280" height="76" alt="Header Nama Situs - menu Beranda, Profil, Album, Artikel, Buku Tamu" usemap="#menuheader" border="0">
+                <map name="menuheader">
+                    <area shape="rect" coords="24,0,230,76" href="index.html" alt="Nama Situs - ke Beranda">
+                    <area shape="rect" coords="405,0,500,76" href="index.html" alt="Beranda">
+                    <area shape="rect" coords="505,0,580,76" href="profil.html" alt="Profil">
+                    <area shape="rect" coords="586,0,672,76" href="gallery.html" alt="Album / Gallery">
+                    <area shape="rect" coords="680,0,760,76" href="artikel.html" alt="Artikel">
+                    <area shape="rect" coords="765,0,870,76" href="bukutamu.html" alt="Buku Tamu">
+                    <area shape="rect" coords="1180,0,1240,76" href="gallery.html" alt="Cari">
+                </map>
+            </td>
+        </tr>
+
+        <!-- MENU NAVIGASI TAMBAHAN (teks) -->
+        <tr>
+            <td>
+                <table width="100%" border="0" cellspacing="2" cellpadding="8">
+                    <tr>
+                    <td align="center" bgcolor="#0077b6"><a href="index.html"><font color="#ffffff">Beranda</font></a></td>
+                    <td align="center" bgcolor="#0077b6"><a href="profil.html"><font color="#ffffff">Profil</font></a></td>
+                    <td align="center" bgcolor="#0077b6"><a href="gallery.html"><font color="#ffffff">Gallery</font></a></td>
+                    <td align="center" bgcolor="#0077b6"><a href="artikel.html"><font color="#ffffff">Artikel</font></a></td>
+                    <td align="center" bgcolor="#f4b335"><a href="bukutamu.html"><font color="#0a1a2b"><b>Buku Tamu</b></font></a></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- BREADCRUMB -->
+        <tr>
+            <td bgcolor="#90e0ef">
+                <table width="100%" border="0" cellspacing="0" cellpadding="6">
+                    <tr>
+                        <td>&nbsp;<font size="2">Anda di sini: <a href="index.html">Beranda</a> &raquo; <b>Buku Tamu</b></font></td>
+                        <td align="right"><font size="2">Gelombang Digital &#126;&#126;&#126;&#126;&#126;&nbsp;</font></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- ISI HALAMAN -->
+        <tr>
+            <td>
+                <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr valign="top">
+                        <!-- SIDEBAR -->
+                        <td width="200" bgcolor="#ade8f4">
+                            <table width="100%" border="0" cellpadding="12">
+                                <tr>
+                                    <td>
+                                        <font color="#023e8a"><b>&#127754; Navigasi Cepat</b></font>
+                                        <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="profil.html">Profil</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="artikel.html">Artikel</a></li>
+                        <li><a href="bukutamu.html">Buku Tamu</a></li>
+                                        </ul>
+                                        <hr>
+                                        <font size="2"><b>Tentang Situs</b><br>
+                                        Situs pribadi bertema lautan, dibuat dengan HTML murni.</font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <!-- KONTEN UTAMA -->
+                        <td bgcolor="#ffffff">
+                            <table width="100%" border="0" cellpadding="20">
+                                <tr>
+                                    <td>
+                        <h1><font color="#0077b6">Buku Tamu</font></h1>
+                        <p>Silakan tinggalkan pesan dan kesan kamu setelah berkunjung ke situs ini.</p>
+                        <form action="#" method="post">
+                            <table width="100%" border="0" cellpadding="8" bgcolor="#e0f7fa">
+                                <tr>
+                                    <td width="160"><label for="nama"><b>Nama</b></label></td>
+                                    <td><input type="text" id="nama" name="nama" size="40" placeholder="Nama lengkap"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="email"><b>Email</b></label></td>
+                                    <td><input type="email" id="email" name="email" size="40" placeholder="Nama@email.com"></td>
+                                </tr>
+                                <tr>
+                                    <td><b>Jenis Kelamin</b></td>
+                                    <td>
+                                        <input type="radio" id="pria" name="gender" value="Laki-laki"> <label for="pria">Laki-laki</label>
+                                        <input type="radio" id="wanita" name="gender" value="Perempuan"> <label for="wanita">Perempuan</label>
+                                    </td>
+                                </tr>
+                                <tr valign="top">
+                                    <td><label for="pesan"><b>Pesan / Kesan</b></label></td>
+                                    <td><textarea id="pesan" name="pesan" rows="6" cols="50" placeholder="Tulis pesan dan kesanmu di sini..."></textarea></td>
+                                </tr>
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td>
+                                        <input type="submit" value="Kirim">
+                                        <input type="reset" value="Reset">
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- FOOTER -->
+        <tr>
+            <td bgcolor="#023e8a" align="center">
+                <table width="100%" border="0" cellpadding="14">
+                    <tr>
+                        <td align="center">
+                            <font color="#ffffff" size="2"><a href="index.html"><font color="#ffffff">Beranda</font></a> | <a href="profil.html"><font color="#ffffff">Profil</font></a> | <a href="gallery.html"><font color="#ffffff">Gallery</font></a> | <a href="artikel.html"><font color="#ffffff">Artikel</font></a> | <a href="bukutamu.html"><font color="#ffffff">Buku Tamu</font></a><br><br>
+                            &copy; 2026 IAN. Dibuat dengan HTML murni.
+                            | <a href="#atas"><font color="#f4b335">&uarr; Kembali ke atas</font></a></font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
